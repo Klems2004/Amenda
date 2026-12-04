@@ -12,7 +12,7 @@ const CONFIG = {
   ownerName: "Amanda",
   phone: "0915 703 8237",
   whatsapp: "2349157038237", // country code + number, no "+", no spaces, no leading 0
-  email: "amanda@gmail.com", // replace with Amanda's real email address
+  email: "Nwoyeuchechukwu3@gmail.com", // replace with Amanda's real email address
   address: "", // optional: a written address shown on the pages. Empty means no address text is shown
   mapQuery: "Abakaliki, Ebonyi State, Nigeria", // what the map searches for
   hours: "Monday to Saturday, 9:00 am to 6:00 pm", // sample hours: ask Amanda for the real ones
